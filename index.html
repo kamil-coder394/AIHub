@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AIHub | AI Marketplace</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/responsive.css">
+
+</head>
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        <span>AI</span>Hub
+    </div>
+
+
+    <div class="nav-links">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="pages/marketplace.html">
+            Marketplace
+        </a>
+
+        <a href="pages/recommend.html">
+            AI Finder
+        </a>
+
+        <a href="pages/compare.html">
+            Compare
+        </a>
+
+    </div>
+
+
+    <div class="nav-actions">
+
+        <a href="pages/login.html"
+           class="login-btn">
+
+            Login
+
+        </a>
+
+        <a href="pages/register.html"
+           class="primary-btn">
+
+            Get Started
+
+        </a>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+
+    <div class="hero-content">
+
+        <div class="hero-badge">
+
+            🚀 AI MODEL MARKETPLACE
+
+        </div>
+
+
+        <h1>
+
+            Find the
+            <span>Right AI</span>
+            for Your Needs
+
+        </h1>
+
+
+        <p>
+
+            Discover, compare and deploy trusted
+            AI models built for your specific
+            requirements.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="pages/marketplace.html"
+               class="primary-btn">
+
+                Explore AI Models →
+
+            </a>
+
+
+            <a href="pages/recommend.html"
+               class="secondary-btn">
+
+                ✨ Find My AI
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- AI TRUST CARD -->
+
+    <div class="hero-card">
+
+        <div class="ai-icon">
+
+            AI
+
+        </div>
+
+
+        <p class="small-title">
+
+            AI TRUST SCORE
+
+        </p>
+
+
+        <h2>
+
+            94<span>/100</span>
+
+        </h2>
+
+
+        <div class="check">
+
+            ✓ Developer Verified
+
+        </div>
+
+
+        <div class="check">
+
+            ✓ Performance Tested
+
+        </div>
+
+
+        <div class="check">
+
+            ✓ Security Checked
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+    <div>
+
+        <p class="section-label">
+
+            AI MODEL SEARCH
+
+        </p>
+
+
+        <h2>
+
+            What are you looking for?
+
+        </h2>
+
+    </div>
+
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="homeSearch"
+            placeholder="Try: coding AI, image generation, speech..."
+        >
+
+
+        <button onclick="searchModels()">
+
+            🔍 Search
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+    <p class="section-label">
+
+        WHY AIHUB?
+
+    </p>
+
+
+    <h2>
+
+        Everything you need to choose AI
+
+    </h2>
+
+
+    <div class="feature-grid">
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                🔎
+            </div>
+
+            <h3>
+                Discover
+            </h3>
+
+            <p>
+                Find AI models for different
+                industries and use cases.
+            </p>
+
+        </div>
+
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                🛡️
+            </div>
+
+            <h3>
+                Trust
+            </h3>
+
+            <p>
+                Evaluate models using ratings,
+                performance and trust scores.
+            </p>
+
+        </div>
+
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                🤖
+            </div>
+
+            <h3>
+                AI Recommendation
+            </h3>
+
+            <p>
+                Get personalized AI model
+                recommendations.
+            </p>
+
+        </div>
+
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                ⚡
+            </div>
+
+            <h3>
+                Deploy
+            </h3>
+
+            <p>
+                Choose and deploy the right
+                model for your requirements.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+    <div class="section-header">
+
+        <div>
+
+            <p class="section-label">
+                EXPLORE
+            </p>
+
+            <h2>
+                Popular Categories
+            </h2>
+
+        </div>
+
+
+        <a href="pages/marketplace.html">
+            View Marketplace →
+        </a>
+
+    </div>
+
+
+
+    <div class="category-grid">
+
+
+        <div class="category-card">
+
+            <span>💻</span>
+
+            <h3>
+                Coding
+            </h3>
+
+            <p>
+                AI for developers
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card">
+
+            <span>👁️</span>
+
+            <h3>
+                Computer Vision
+            </h3>
+
+            <p>
+                Image & video AI
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card">
+
+            <span>📝</span>
+
+            <h3>
+                NLP
+            </h3>
+
+            <p>
+                Text & language AI
+            </p>
+
+        </div>
+
+
+
+        <div class="category-card">
+
+            <span>🗣️</span>
+
+            <h3>
+                Speech
+            </h3>
+
+            <p>
+                Voice & audio AI
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+    <h2>
+
+        Not sure which AI model to choose?
+
+    </h2>
+
+
+    <p>
+
+        Tell us your requirements and our
+        AI Finder will recommend the best models.
+
+    </p>
+
+
+    <a href="pages/recommend.html"
+       class="primary-btn">
+
+        Find My AI →
+
+    </a>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="logo">
+
+        <span>AI</span>Hub
+
+    </div>
+
+
+    <p>
+
+        Discover. Compare. Trust. Deploy AI.
+
+    </p>
+
+
+    <small>
+
+        © 2026 AIHub
+
+    </small>
+
+</footer>
+
+
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>

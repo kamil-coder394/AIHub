@@ -1,0 +1,327 @@
+<!-- AI Marketplace -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Marketplace | AIHub</title>
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="../css/marketplace.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <a href="../index.html" class="logo">
+        <span>AI</span>Hub
+    </a>
+
+    <div class="nav-links">
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+        <a href="marketplace.html">
+            Marketplace
+        </a>
+
+        <a href="recommend.html">
+            AI Finder
+        </a>
+
+        <a href="compare.html">
+            Compare
+        </a>
+
+    </div>
+
+    <div class="nav-actions">
+
+        <a href="dashboard.html"
+           class="login-btn">
+
+            Dashboard
+
+        </a>
+
+        <a href="recommend.html"
+           class="primary-btn">
+
+            ✨ AI Finder
+
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="market-header">
+
+    <div>
+
+        <p class="section-label">
+            AI MARKETPLACE
+        </p>
+
+        <h1>
+            Discover the right AI model
+        </h1>
+
+        <p>
+            Explore trusted AI models for coding,
+            vision, language, speech and more.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SEARCH ================= -->
+
+<section class="market-search">
+
+    <div class="search-container">
+
+        <span>🔍</span>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search AI models..."
+        >
+
+    </div>
+
+</section>
+
+
+<!-- ================= MARKETPLACE ================= -->
+
+<main class="market-container">
+
+
+    <!-- FILTER SIDEBAR -->
+
+    <aside class="filters">
+
+        <h3>
+            Filters
+        </h3>
+
+
+        <!-- CATEGORY -->
+
+        <div class="filter-group">
+
+            <label>
+                Category
+            </label>
+
+            <select id="categoryFilter">
+
+                <option value="all">
+                    All Categories
+                </option>
+
+                <option value="Coding">
+                    Coding
+                </option>
+
+                <option value="NLP">
+                    NLP
+                </option>
+
+                <option value="Computer Vision">
+                    Computer Vision
+                </option>
+
+                <option value="Speech">
+                    Speech
+                </option>
+
+                <option value="Data Science">
+                    Data Science
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- BUDGET -->
+
+        <div class="filter-group">
+
+            <label>
+                Maximum Budget
+            </label>
+
+            <select id="priceFilter">
+
+                <option value="999999">
+                    Any Budget
+                </option>
+
+                <option value="500">
+                    Under ₹500
+                </option>
+
+                <option value="1000">
+                    Under ₹1,000
+                </option>
+
+                <option value="2000">
+                    Under ₹2,000
+                </option>
+
+                <option value="5000">
+                    Under ₹5,000
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- RATING -->
+
+        <div class="filter-group">
+
+            <label>
+                Minimum Rating
+            </label>
+
+            <select id="ratingFilter">
+
+                <option value="0">
+                    Any Rating
+                </option>
+
+                <option value="4">
+                    ⭐ 4+
+                </option>
+
+                <option value="4.5">
+                    ⭐ 4.5+
+                </option>
+
+                <option value="4.8">
+                    ⭐ 4.8+
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <button
+            id="clearFilters"
+            class="clear-btn">
+
+            Clear Filters
+
+        </button>
+
+    </aside>
+
+
+    <!-- MODEL AREA -->
+
+    <section class="models-area">
+
+
+        <div class="models-top">
+
+            <div>
+
+                <h2>
+                    AI Models
+                </h2>
+
+                <p id="resultCount">
+                    Loading models...
+                </p>
+
+            </div>
+
+
+            <select id="sortFilter">
+
+                <option value="rating">
+                    Highest Rated
+                </option>
+
+                <option value="price-low">
+                    Price: Low to High
+                </option>
+
+                <option value="price-high">
+                    Price: High to Low
+                </option>
+
+                <option value="trust">
+                    Highest Trust Score
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- MODEL GRID -->
+
+        <div
+            id="modelGrid"
+            class="model-grid">
+
+        </div>
+
+
+        <!-- NO RESULTS -->
+
+        <div
+            id="noResults"
+            class="no-results">
+
+            <div>
+                🔍
+            </div>
+
+            <h3>
+                No AI models found
+            </h3>
+
+            <p>
+                Try changing your filters or search.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="../js/marketplace.js"></script>
+
+</body>
+
+</html>

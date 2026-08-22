@@ -1,0 +1,1003 @@
+
+[
+  {
+    "id": 1,
+    "name": "CodeMate AI",
+    "category": "Coding",
+    "icon": "💻",
+    "description": "AI coding assistant for developers, debugging and code generation.",
+    "price": 499,
+    "rating": 4.9,
+    "trustScore": 94
+  },
+  {
+    "id": 2,
+    "name": "VisionPro AI",
+    "category": "Computer Vision",
+    "icon": "👁️",
+    "description": "Computer vision model for image classification and object detection.",
+    "price": 999,
+    "rating": 4.8,
+    "trustScore": 91
+  },
+  {
+    "id": 3,
+    "name": "TextMind NLP",
+    "category": "NLP",
+    "icon": "📝",
+    "description": "Natural language processing model for text analysis and summarization.",
+    "price": 699,
+    "rating": 4.7,
+    "trustScore": 93
+  },
+  {
+    "id": 4,
+    "name": "VoiceAI Pro",
+    "category": "Speech",
+    "icon": "🗣️",
+    "description": "Speech recognition and voice processing model for applications.",
+    "price": 799,
+    "rating": 4.6,
+    "trustScore": 89
+  },
+  {
+    "id": 5,
+    "name": "DataGen AI",
+    "category": "Data Science",
+    "icon": "📊",
+    "description": "AI model for data analysis, prediction and synthetic data generation.",
+    "price": 1299,
+    "rating": 4.8,
+    "trustScore": 92
+  },
+  {
+    "id": 6,
+    "name": "CodeVision",
+    "category": "Coding",
+    "icon": "⚡",
+    "description": "AI model combining programming assistance with technical analysis.",
+    "price": 1499,
+    "rating": 4.9,
+    "trustScore": 96
+  },
+  {
+    "id": 7,
+    "name": "SmartTranslate",
+    "category": "NLP",
+    "icon": "🌐",
+    "description": "Multilingual AI model for translation and language understanding.",
+    "price": 399,
+    "rating": 4.5,
+    "trustScore": 88
+  },
+  {
+    "id": 8,
+    "name": "ImageGen X",
+    "category": "Computer Vision",
+    "icon": "🎨",
+    "description": "Generative AI model for creative image generation.",
+    "price": 1999,
+    "rating": 4.9,
+    "trustScore": 95
+  },
+  {
+    "id": 9,
+    "name": "AudioSynth AI",
+    "category": "Speech",
+    "icon": "🎵",
+    "description": "Generates realistic soundscapes, music, and voiceovers from text prompts.",
+    "price": 899,
+    "rating": 4.7,
+    "trustScore": 90
+  },
+  {
+    "id": 10,
+    "name": "NeuralPredict",
+    "category": "Data Science",
+    "icon": "📈",
+    "description": "Advanced predictive analytics for stock markets and financial trends.",
+    "price": 2499,
+    "rating": 4.8,
+    "trustScore": 97
+  },
+  {
+    "id": 11,
+    "name": "BugHunter AI",
+    "category": "Coding",
+    "icon": "🐞",
+    "description": "Automated vulnerability scanning and security patch generation for codebases.",
+    "price": 1199,
+    "rating": 4.6,
+    "trustScore": 91
+  },
+  {
+    "id": 12,
+    "name": "DocuExtract",
+    "category": "NLP",
+    "icon": "📄",
+    "description": "Extracts structured data, tables, and insights from scanned documents.",
+    "price": 599,
+    "rating": 4.4,
+    "trustScore": 87
+  },
+  {
+    "id": 13,
+    "name": "MotionDetect",
+    "category": "Computer Vision",
+    "icon": "📹",
+    "description": "Real-time video tracking and gesture recognition engine for security.",
+    "price": 1599,
+    "rating": 4.7,
+    "trustScore": 93
+  },
+  {
+    "id": 14,
+    "name": "WhisperFlow",
+    "category": "Speech",
+    "icon": "🎙️",
+    "description": "Ultra-fast live speech-to-text transcription with punctuation and diarization.",
+    "price": 449,
+    "rating": 4.8,
+    "trustScore": 94
+  },
+  {
+    "id": 15,
+    "name": "AutoML Studio",
+    "category": "Data Science",
+    "icon": "🤖",
+    "description": "No-code platform to train, tune, and deploy custom machine learning models.",
+    "price": 2999,
+    "rating": 4.9,
+    "trustScore": 98
+  },
+  {
+    "id": 16,
+    "name": "RefactorBot",
+    "category": "Coding",
+    "icon": "🛠️",
+    "description": "Automatically modernizes legacy code and cleans up technical debt.",
+    "price": 899,
+    "rating": 4.5,
+    "trustScore": 89
+  },
+  {
+    "id": 17,
+    "name": "Sentiment360",
+    "category": "NLP",
+    "icon": "💬",
+    "description": "Analyzes customer feedback across social media for sentiment and intent.",
+    "price": 749,
+    "rating": 4.6,
+    "trustScore": 90
+  },
+  {
+    "id": 18,
+    "name": "Deep3D Vision",
+    "category": "Computer Vision",
+    "icon": "🧊",
+    "description": "Converts 2D photos into high-fidelity 3D mesh assets for gaming.",
+    "price": 2199,
+    "rating": 4.8,
+    "trustScore": 94
+  },
+  {
+    "id": 19,
+    "name": "EchoCloner",
+    "category": "Speech",
+    "icon": "🔊",
+    "description": "Clones natural human voices using just a 5-second audio sample.",
+    "price": 1099,
+    "rating": 4.3,
+    "trustScore": 85
+  },
+  {
+    "id": 20,
+    "name": "QueryCraft",
+    "category": "Data Science",
+    "icon": "🔍",
+    "description": "Converts plain English queries into optimized SQL and MongoDB scripts.",
+    "price": 349,
+    "rating": 4.7,
+    "trustScore": 92
+  },
+  {
+    "id": 21,
+    "name": "GitOptimizer",
+    "category": "Coding",
+    "icon": "🔀",
+    "description": "AI-powered pull request reviewer and merge conflict resolver.",
+    "price": 599,
+    "rating": 4.7,
+    "trustScore": 91
+  },
+  {
+    "id": 22,
+    "name": "FaceAuth Pro",
+    "category": "Computer Vision",
+    "icon": "👤",
+    "description": "Liveness-detection biometric facial authentication system.",
+    "price": 1299,
+    "rating": 4.8,
+    "trustScore": 96
+  },
+  {
+    "id": 23,
+    "name": "GrammarSync",
+    "category": "NLP",
+    "icon": "✍️",
+    "description": "Context-aware style editor and grammatical correction tool.",
+    "price": 299,
+    "rating": 4.6,
+    "trustScore": 88
+  },
+  {
+    "id": 24,
+    "name": "VoiceIsolate",
+    "category": "Speech",
+    "icon": "🎧",
+    "description": "Removes background noise and isolates vocals in real time.",
+    "price": 499,
+    "rating": 4.9,
+    "trustScore": 95
+  },
+  {
+    "id": 25,
+    "name": "TimeSeries Lab",
+    "category": "Data Science",
+    "icon": "📉",
+    "description": "Specialized forecasting engine for sequential sensor and financial data.",
+    "price": 1899,
+    "rating": 4.7,
+    "trustScore": 93
+  },
+  {
+    "id": 26,
+    "name": "APIGenius",
+    "category": "Coding",
+    "icon": "🔌",
+    "description": "Generates OpenAPI specifications and mock backends from designs.",
+    "price": 699,
+    "rating": 4.5,
+    "trustScore": 89
+  },
+  {
+    "id": 27,
+    "name": "MedicalVision",
+    "category": "Computer Vision",
+    "icon": "🩺",
+    "description": "Assists radiographers by flagging anomalies in X-rays and MRI scans.",
+    "price": 3499,
+    "rating": 4.9,
+    "trustScore": 99
+  },
+  {
+    "id": 28,
+    "name": "CopyCraft",
+    "category": "NLP",
+    "icon": "💡",
+    "description": "Generates marketing copy, ad headlines, and email campaigns.",
+    "price": 449,
+    "rating": 4.4,
+    "trustScore": 86
+  },
+  {
+    "id": 29,
+    "name": "PolyGlot Voice",
+    "category": "Speech",
+    "icon": "🗣️",
+    "description": "Real-time speech-to-speech translation retaining original voice tone.",
+    "price": 1399,
+    "rating": 4.8,
+    "trustScore": 94
+  },
+  {
+    "id": 30,
+    "name": "BioData Engine",
+    "category": "Data Science",
+    "icon": "🧬",
+    "description": "Analyzes genomic sequencing data to identify biological markers.",
+    "price": 4999,
+    "rating": 4.9,
+    "trustScore": 97
+  },
+  {
+    "id": 31,
+    "name": "DevSecOps AI",
+    "category": "Coding",
+    "icon": "🛡️",
+    "description": "Continuous CI/CD pipeline monitor for secret leaks and policy breaches.",
+    "price": 1799,
+    "rating": 4.8,
+    "trustScore": 95
+  },
+  {
+    "id": 32,
+    "name": "OCR Master",
+    "category": "Computer Vision",
+    "icon": "🔍",
+    "description": "High-accuracy text recognition from degraded images and handwriting.",
+    "price": 399,
+    "rating": 4.6,
+    "trustScore": 90
+  },
+  {
+    "id": 33,
+    "name": "LegalClause AI",
+    "category": "NLP",
+    "icon": "⚖️",
+    "description": "Scans legal contracts to flag non-standard clauses and risk factors.",
+    "price": 1599,
+    "rating": 4.7,
+    "trustScore": 93
+  },
+  {
+    "id": 34,
+    "name": "SonicDub",
+    "category": "Speech",
+    "icon": "🎬",
+    "description": "Automated lip-synced video dubbing in over 40 global languages.",
+    "price": 1999,
+    "rating": 4.7,
+    "trustScore": 91
+  },
+  {
+    "id": 35,
+    "name": "ChurnPredictor",
+    "category": "Data Science",
+    "icon": "📉",
+    "description": "Identifies customer attrition risk early with actionable retentions.",
+    "price": 899,
+    "rating": 4.5,
+    "trustScore": 88
+  },
+  {
+    "id": 36,
+    "name": "RegexGenie",
+    "category": "Coding",
+    "icon": "🧩",
+    "description": "Converts plain text requests into complex regular expressions.",
+    "price": 199,
+    "rating": 4.3,
+    "trustScore": 84
+  },
+  {
+    "id": 37,
+    "name": "AeroScan AI",
+    "category": "Computer Vision",
+    "icon": "🚁",
+    "description": "Processes drone aerial footage for agricultural and construction analysis.",
+    "price": 2799,
+    "rating": 4.9,
+    "trustScore": 96
+  },
+  {
+    "id": 38,
+    "name": "ChatBot Studio",
+    "category": "NLP",
+    "icon": "🤖",
+    "description": "Drag-and-drop builder for custom conversational customer support agents.",
+    "price": 799,
+    "rating": 4.6,
+    "trustScore": 91
+  },
+  {
+    "id": 39,
+    "name": "AccentTamer",
+    "category": "Speech",
+    "icon": "🎙️",
+    "description": "Real-time voice accent smoothing for call center representatives.",
+    "price": 649,
+    "rating": 4.2,
+    "trustScore": 82
+  },
+  {
+    "id": 40,
+    "name": "FraudLens",
+    "category": "Data Science",
+    "icon": "💳",
+    "description": "Real-time transaction scoring engine to block fraudulent payments.",
+    "price": 3199,
+    "rating": 4.9,
+    "trustScore": 98
+  },
+  {
+    "id": 41,
+    "name": "CSSGenius",
+    "category": "Coding",
+    "icon": "🎨",
+    "description": "Generates responsive Tailwind and CSS code from visual mockups.",
+    "price": 299,
+    "rating": 4.5,
+    "trustScore": 87
+  },
+  {
+    "id": 42,
+    "name": "RetailSense",
+    "category": "Computer Vision",
+    "icon": "🛒",
+    "description": "Tracks shelf stock levels and shopper movement in retail spaces.",
+    "price": 2299,
+    "rating": 4.7,
+    "trustScore": 92
+  },
+  {
+    "id": 43,
+    "name": "TopicMiner",
+    "category": "NLP",
+    "icon": "📊",
+    "description": "Extracts trending themes and key phrases from massive text datasets.",
+    "price": 549,
+    "rating": 4.4,
+    "trustScore": 86
+  },
+  {
+    "id": 44,
+    "name": "AudioCleaner",
+    "category": "Speech",
+    "icon": "🎛️",
+    "description": "Automated audio mastering and spectral repair for podcasters.",
+    "price": 349,
+    "rating": 4.6,
+    "trustScore": 89
+  },
+  {
+    "id": 45,
+    "name": "MarketGen",
+    "category": "Data Science",
+    "icon": "🚀",
+    "description": "Simulates consumer behavior to test marketing strategies pre-launch.",
+    "price": 1699,
+    "rating": 4.6,
+    "trustScore": 90
+  },
+  {
+    "id": 46,
+    "name": "DockerAI",
+    "category": "Coding",
+    "icon": "🐳",
+    "description": "Creates optimized Dockerfiles and Kubernetes manifests automatically.",
+    "price": 499,
+    "rating": 4.8,
+    "trustScore": 93
+  },
+  {
+    "id": 47,
+    "name": "SuperRes AI",
+    "category": "Computer Vision",
+    "icon": "🔍",
+    "description": "Upscales low-resolution images up to 16x without quality loss.",
+    "price": 799,
+    "rating": 4.9,
+    "trustScore": 95
+  },
+  {
+    "id": 48,
+    "name": "SummarizeIt",
+    "category": "NLP",
+    "icon": "📌",
+    "description": "Turns long research papers and articles into executive bullet points.",
+    "price": 249,
+    "rating": 4.5,
+    "trustScore": 88
+  },
+  {
+    "id": 49,
+    "name": "VoiceWake",
+    "category": "Speech",
+    "icon": "🔔",
+    "description": "Lightweight wake-word detection engine for embedded IoT devices.",
+    "price": 899,
+    "rating": 4.7,
+    "trustScore": 91
+  },
+  {
+    "id": 50,
+    "name": "RecommenderPro",
+    "category": "Data Science",
+    "icon": "🎯",
+    "description": "Personalized product recommendation engine for e-commerce platforms.",
+    "price": 1499,
+    "rating": 4.8,
+    "trustScore": 94
+  },
+  {
+    "id": 51,
+    "name": "TestCraft AI",
+    "category": "Coding",
+    "icon": "🧪",
+    "description": "Automatically generates unit and integration tests for popular frameworks.",
+    "price": 649,
+    "rating": 4.6,
+    "trustScore": 90
+  },
+  {
+    "id": 52,
+    "name": "ThermalVision",
+    "category": "Computer Vision",
+    "icon": "🌡️",
+    "description": "Processes thermal imaging to detect equipment overheating and leaks.",
+    "price": 2599,
+    "rating": 4.8,
+    "trustScore": 93
+  },
+  {
+    "id": 53,
+    "name": "PromptPerfect",
+    "category": "NLP",
+    "icon": "🪄",
+    "description": "Optimizes user prompts to get superior outputs from Large Language Models.",
+    "price": 199,
+    "rating": 4.7,
+    "trustScore": 92
+  },
+  {
+    "id": 54,
+    "name": "SingingVoice AI",
+    "category": "Speech",
+    "icon": "🎤",
+    "description": "Generates realistic studio-quality vocals from midi notes and lyrics.",
+    "price": 1199,
+    "rating": 4.5,
+    "trustScore": 87
+  },
+  {
+    "id": 55,
+    "name": "GraphMind",
+    "category": "Data Science",
+    "icon": "🕸️",
+    "description": "Knowledge graph builder that connects unstructured data nodes automatically.",
+    "price": 2099,
+    "rating": 4.8,
+    "trustScore": 95
+  },
+  {
+    "id": 56,
+    "name": "SQLOptimizer",
+    "category": "Coding",
+    "icon": "⚡",
+    "description": "Analyzes slow database queries and provides execution plan fixes.",
+    "price": 399,
+    "rating": 4.7,
+    "trustScore": 91
+  },
+  {
+    "id": 57,
+    "name": "BgRemover Pro",
+    "category": "Computer Vision",
+    "icon": "✂️",
+    "description": "Instant precise background removal for e-commerce product photos.",
+    "price": 299,
+    "rating": 4.9,
+    "trustScore": 96
+  },
+  {
+    "id": 58,
+    "name": "EntityExtractor",
+    "category": "NLP",
+    "icon": "🏷️",
+    "description": "Identifies named entities, dates, locations, and custom tokens in text.",
+    "price": 499,
+    "rating": 4.4,
+    "trustScore": 88
+  },
+  {
+    "id": 59,
+    "name": "SoundFX AI",
+    "category": "Speech",
+    "icon": "🔊",
+    "description": "Generates custom Foley sound effects from descriptive textual inputs.",
+    "price": 599,
+    "rating": 4.6,
+    "trustScore": 89
+  },
+  {
+    "id": 60,
+    "name": "CausalInference",
+    "category": "Data Science",
+    "icon": "🔀",
+    "description": "Determines cause-and-effect relationships rather than simple correlations.",
+    "price": 3499,
+    "rating": 4.9,
+    "trustScore": 97
+  },
+  {
+    "id": 61,
+    "name": "FlutterGen",
+    "category": "Coding",
+    "icon": "📱",
+    "description": "Converts Figma app designs directly into clean Flutter source code.",
+    "price": 799,
+    "rating": 4.6,
+    "trustScore": 89
+  },
+  {
+    "id": 62,
+    "name": "PoseEstimator",
+    "category": "Computer Vision",
+    "icon": "🏃",
+    "description": "Tracks human body skeletal joints in real time for fitness apps.",
+    "price": 1199,
+    "rating": 4.7,
+    "trustScore": 92
+  },
+  {
+    "id": 63,
+    "name": "IntentEngine",
+    "category": "NLP",
+    "icon": "🎯",
+    "description": "Classifies customer search intent to improve conversion routing.",
+    "price": 699,
+    "rating": 4.5,
+    "trustScore": 87
+  },
+  {
+    "id": 64,
+    "name": "VoiceEmotion",
+    "category": "Speech",
+    "icon": "🎭",
+    "description": "Detects speaker emotional state from vocal frequency and cadence.",
+    "price": 899,
+    "rating": 4.3,
+    "trustScore": 83
+  },
+  {
+    "id": 65,
+    "name": "PricingDynamic",
+    "category": "Data Science",
+    "icon": "🏷️",
+    "description": "Optimizes e-commerce product pricing in real time based on demand.",
+    "price": 1899,
+    "rating": 4.8,
+    "trustScore": 93
+  },
+  {
+    "id": 66,
+    "name": "SchemaCraft",
+    "category": "Coding",
+    "icon": "🗄️",
+    "description": "Generates normalized relational database schemas from specifications.",
+    "price": 349,
+    "rating": 4.6,
+    "trustScore": 90
+  },
+  {
+    "id": 67,
+    "name": "PixelRestore",
+    "category": "Computer Vision",
+    "icon": "🖼️",
+    "description": "Restores damaged, scratched, or faded historical photographs automatically.",
+    "price": 499,
+    "rating": 4.8,
+    "trustScore": 94
+  },
+  {
+    "id": 68,
+    "name": "PlagiarismCheck",
+    "category": "NLP",
+    "icon": "🛡️",
+    "description": "Detects AI-generated content and semantic similarity across the web.",
+    "price": 399,
+    "rating": 4.6,
+    "trustScore": 91
+  },
+  {
+    "id": 69,
+    "name": "SpeechToCmd",
+    "category": "Speech",
+    "icon": "⚡",
+    "description": "Converts spoken voice instructions into low-latency system commands.",
+    "price": 549,
+    "rating": 4.5,
+    "trustScore": 88
+  },
+  {
+    "id": 70,
+    "name": "AnomalyDetector",
+    "category": "Data Science",
+    "icon": "🚨",
+    "description": "Flags unusual spikes or drops in complex telemetry and server logs.",
+    "price": 1299,
+    "rating": 4.8,
+    "trustScore": 95
+  },
+  {
+    "id": 71,
+    "name": "GraphQLWizard",
+    "category": "Coding",
+    "icon": "🕸️",
+    "description": "Auto-generates GraphQL schemas, resolvers, and types from databases.",
+    "price": 599,
+    "rating": 4.7,
+    "trustScore": 92
+  },
+  {
+    "id": 72,
+    "name": "DepthMap AI",
+    "category": "Computer Vision",
+    "icon": "📐",
+    "description": "Estimates monocular depth maps from standard single 2D camera images.",
+    "price": 999,
+    "rating": 4.6,
+    "trustScore": 89
+  },
+  {
+    "id": 73,
+    "name": "ReadabilityPro",
+    "category": "NLP",
+    "icon": "📖",
+    "description": "Rewrites complex technical text to fit targeted reading age levels.",
+    "price": 299,
+    "rating": 4.4,
+    "trustScore": 87
+  },
+  {
+    "id": 74,
+    "name": "NoiseCancel Engine",
+    "category": "Speech",
+    "icon": "🔇",
+    "description": "DSP plugin using deep learning to cancel stationary noise in calls.",
+    "price": 399,
+    "rating": 4.8,
+    "trustScore": 93
+  },
+  {
+    "id": 75,
+    "name": "CLTV Forecast",
+    "category": "Data Science",
+    "icon": "💎",
+    "description": "Predicts long-term customer lifetime value from early touchpoints.",
+    "price": 1599,
+    "rating": 4.7,
+    "trustScore": 91
+  },
+  {
+    "id": 76,
+    "name": "WasmCompiler AI",
+    "category": "Coding",
+    "icon": "⚙️",
+    "description": "Optimizes C++/Rust code compilation directly to WebAssembly target.",
+    "price": 899,
+    "rating": 4.8,
+    "trustScore": 94
+  },
+  {
+    "id": 77,
+    "name": "DefectScan",
+    "category": "Computer Vision",
+    "icon": "🔍",
+    "description": "Industrial manufacturing visual inspection for quality assurance.",
+    "price": 3899,
+    "rating": 4.9,
+    "trustScore": 98
+  },
+  {
+    "id": 78,
+    "name": "KeywordGen",
+    "category": "NLP",
+    "icon": "🔑",
+    "description": "Extracts high-performing SEO keywords and search topics from content.",
+    "price": 349,
+    "rating": 4.5,
+    "trustScore": 88
+  },
+  {
+    "id": 79,
+    "name": "VocalTuner AI",
+    "category": "Speech",
+    "icon": "🎼",
+    "description": "Natural auto-pitch correction and formants adjustment for singers.",
+    "price": 699,
+    "rating": 4.6,
+    "trustScore": 90
+  },
+  {
+    "id": 80,
+    "name": "Attribution AI",
+    "category": "Data Science",
+    "icon": "📊",
+    "description": "Multi-touch marketing attribution model using Shapley value calculations.",
+    "price": 2199,
+    "rating": 4.7,
+    "trustScore": 92
+  },
+  {
+    "id": 81,
+    "name": "TypeScriptor",
+    "category": "Coding",
+    "icon": "📘",
+    "description": "Converts plain JavaScript codebases into strictly typed TypeScript code.",
+    "price": 449,
+    "rating": 4.7,
+    "trustScore": 93
+  },
+  {
+    "id": 82,
+    "name": "GazeTracker",
+    "category": "Computer Vision",
+    "icon": "👁️",
+    "description": "Tracks user eye-gaze position on desktop screens without hardware.",
+    "price": 1499,
+    "rating": 4.4,
+    "trustScore": 86
+  },
+  {
+    "id": 83,
+    "name": "DialectIdentify",
+    "category": "NLP",
+    "icon": "🗺️",
+    "description": "Identifies regional language dialects and nuances in written text.",
+    "price": 499,
+    "rating": 4.3,
+    "trustScore": 85
+  },
+  {
+    "id": 84,
+    "name": "SpeechCompressor",
+    "category": "Speech",
+    "icon": "📦",
+    "description": "Compresses voice audio files up to 90% without perceptual loss.",
+    "price": 299,
+    "rating": 4.6,
+    "trustScore": 90
+  },
+  {
+    "id": 85,
+    "name": "SupplyChain Predict",
+    "category": "Data Science",
+    "icon": "🚚",
+    "description": "Forecasts inventory delays and optimizes logistics delivery routes.",
+    "price": 2999,
+    "rating": 4.9,
+    "trustScore": 96
+  },
+  {
+    "id": 86,
+    "name": "CodeDoc AI",
+    "category": "Coding",
+    "icon": "📚",
+    "description": "Generates technical documentation and JSDoc comments automatically.",
+    "price": 399,
+    "rating": 4.6,
+    "trustScore": 91
+  },
+  {
+    "id": 87,
+    "name": "SatelliteVision",
+    "category": "Computer Vision",
+    "icon": "🛰️",
+    "description": "Analyzes satellite imagery for land usage and deforestation tracking.",
+    "price": 4299,
+    "rating": 4.9,
+    "trustScore": 97
+  },
+  {
+    "id": 88,
+    "name": "ClaimVerify NLP",
+    "category": "NLP",
+    "icon": "🔎",
+    "description": "Cross-references news articles against trusted databases for fact checks.",
+    "price": 899,
+    "rating": 4.5,
+    "trustScore": 89
+  },
+  {
+    "id": 89,
+    "name": "VoicePrint Pro",
+    "category": "Speech",
+    "icon": "🔒",
+    "description": "Speaker verification engine based on unique vocal biometrics.",
+    "price": 1699,
+    "rating": 4.8,
+    "trustScore": 95
+  },
+  {
+    "id": 90,
+    "name": "RiskScorer AI",
+    "category": "Data Science",
+    "icon": "📊",
+    "description": "Calculates credit default risk scores for financial underwriting.",
+    "price": 2499,
+    "rating": 4.8,
+    "trustScore": 96
+  },
+  {
+    "id": 91,
+    "name": "K8sAutoscaler",
+    "category": "Coding",
+    "icon": "☸️",
+    "description": "Predictively scales Kubernetes pod replicas based on workload patterns.",
+    "price": 1199,
+    "rating": 4.7,
+    "trustScore": 93
+  },
+  {
+    "id": 92,
+    "name": "OCR PlateReader",
+    "category": "Computer Vision",
+    "icon": "🚘",
+    "description": "Automatic license plate recognition for parking systems and security.",
+    "price": 899,
+    "rating": 4.7,
+    "trustScore": 92
+  },
+  {
+    "id": 93,
+    "name": "ChatModerator",
+    "category": "NLP",
+    "icon": "🛡️",
+    "description": "Filters toxic messages, spam, and profanity in online communities.",
+    "price": 499,
+    "rating": 4.8,
+    "trustScore": 94
+  },
+  {
+    "id": 94,
+    "name": "SpatialAudio AI",
+    "category": "Speech",
+    "icon": "🎧",
+    "description": "Converts stereo audio into 3D immersive spatial sound fields.",
+    "price": 799,
+    "rating": 4.5,
+    "trustScore": 88
+  },
+  {
+    "id": 95,
+    "name": "A/B Testing Engine",
+    "category": "Data Science",
+    "icon": "🧪",
+    "description": "Bayesian statistical framework for fast A/B test confidence scoring.",
+    "price": 999,
+    "rating": 4.7,
+    "trustScore": 92
+  },
+  {
+    "id": 96,
+    "name": "EnvChecker",
+    "category": "Coding",
+    "icon": "⚙️",
+    "description": "Validates system environment dependencies and prevents build errors.",
+    "price": 149,
+    "rating": 4.2,
+    "trustScore": 84
+  },
+  {
+    "id": 97,
+    "name": "CrowdCount AI",
+    "category": "Computer Vision",
+    "icon": "👥",
+    "description": "Estimates density and headcount from high-density venue cameras.",
+    "price": 1799,
+    "rating": 4.6,
+    "trustScore": 90
+  },
+  {
+    "id": 98,
+    "name": "EmailParser NLP",
+    "category": "NLP",
+    "icon": "✉️",
+    "description": "Extracts actionable order details, dates, and requests from emails.",
+    "price": 399,
+    "rating": 4.5,
+    "trustScore": 89
+  },
+  {
+    "id": 99,
+    "name": "TTS Neural Engine",
+    "category": "Speech",
+    "icon": "🗣️",
+    "description": "Natural neural text-to-speech engine with emotional intonation controls.",
+    "price": 849,
+    "rating": 4.8,
+    "trustScore": 94
+  },
+  {
+    "id": 100,
+    "name": "DataClean Studio",
+    "category": "Data Science",
+    "icon": "🧹",
+    "description": "Automates missing value imputation, outlier detection, and data deduplication.",
+    "price": 699,
+    "rating": 4.7,
+    "trustScore": 93
+  }
+]

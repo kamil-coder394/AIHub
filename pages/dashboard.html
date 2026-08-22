@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | AIHub</title>
+
+    <!-- Existing global CSS -->
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="../css/responsive.css">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+     ===================================================== -->
+
+<nav class="navbar">
+
+    <a href="../index.html"
+       class="logo">
+
+        <span>AI</span>Hub
+
+    </a>
+
+
+    <div class="nav-links">
+
+        <a href="../index.html">
+            Home
+        </a>
+
+        <a href="marketplace.html">
+            Marketplace
+        </a>
+
+        <a href="recommend.html">
+            AI Finder
+        </a>
+
+        <a href="compare.html">
+            Compare
+        </a>
+
+    </div>
+
+
+    <div class="dashboard-user">
+
+        <img
+            id="navUserPhoto"
+            src="https://ui-avatars.com/api/?name=User"
+            alt="User"
+            class="nav-user-photo"
+        >
+
+        <span id="navUserName">
+            User
+        </span>
+
+        <button
+            id="logoutBtn"
+            class="logout-btn">
+
+            Logout
+
+        </button>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     DASHBOARD
+     ===================================================== -->
+
+<main class="dashboard-container">
+
+
+    <!-- HEADER -->
+
+    <section class="dashboard-welcome">
+
+        <div>
+
+            <p class="section-label">
+                PERSONAL AI WORKSPACE
+            </p>
+
+            <h1>
+
+                Welcome back,
+                <span id="welcomeName">
+                    User
+                </span>
+                👋
+
+            </h1>
+
+            <p>
+
+                Discover AI models,
+                track your choices and
+                get personalized recommendations.
+
+            </p>
+
+        </div>
+
+
+        <a
+            href="recommend.html"
+            class="primary-btn">
+
+            ✨ Find My AI
+
+        </a>
+
+    </section>
+
+
+
+    <!-- =================================================
+         STAT CARDS
+         ================================================= -->
+
+    <section class="stats-grid">
+
+
+        <div class="dashboard-stat">
+
+            <div class="stat-icon">
+                ❤️
+            </div>
+
+            <div>
+
+                <span>
+                    SAVED MODELS
+                </span>
+
+                <strong id="savedCount">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="dashboard-stat">
+
+            <div class="stat-icon">
+                ⚖️
+            </div>
+
+            <div>
+
+                <span>
+                    COMPARISONS
+                </span>
+
+                <strong id="compareCount">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="dashboard-stat">
+
+            <div class="stat-icon">
+                🤖
+            </div>
+
+            <div>
+
+                <span>
+                    AI SEARCHES
+                </span>
+
+                <strong id="searchCount">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="dashboard-stat">
+
+            <div class="stat-icon">
+                ⭐
+            </div>
+
+            <div>
+
+                <span>
+                    AI MATCH
+                </span>
+
+                <strong id="matchScore">
+                    --
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         MAIN DASHBOARD GRID
+         ================================================= -->
+
+    <section class="dashboard-grid">
+
+
+        <!-- RECOMMENDATION -->
+
+        <div class="dashboard-card recommendation-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <p class="section-label">
+                        PERSONALIZED
+                    </p>
+
+                    <h2>
+                        Recommended for You
+                    </h2>
+
+                </div>
+
+                <span class="ai-badge">
+                    AI POWERED
+                </span>
+
+            </div>
+
+
+            <div id="recommendationArea">
+
+                <div class="dashboard-loading">
+
+                    Loading recommendations...
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- QUICK ACTIONS -->
+
+        <div class="dashboard-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <p class="section-label">
+                        QUICK ACTIONS
+                    </p>
+
+                    <h2>
+                        AI Workspace
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="quick-actions">
+
+
+                <a href="marketplace.html"
+                   class="quick-action">
+
+                    <span>🔎</span>
+
+                    <div>
+
+                        <strong>
+                            Explore Models
+                        </strong>
+
+                        <small>
+                            Browse AI marketplace
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+
+                <a href="recommend.html"
+                   class="quick-action">
+
+                    <span>✨</span>
+
+                    <div>
+
+                        <strong>
+                            AI Finder
+                        </strong>
+
+                        <small>
+                            Get model recommendations
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+
+                <a href="compare.html"
+                   class="quick-action">
+
+                    <span>⚖️</span>
+
+                    <div>
+
+                        <strong>
+                            Compare Models
+                        </strong>
+
+                        <small>
+                            Compare your selected AI
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+
+                <button
+                    id="openChatBtn"
+                    class="quick-action">
+
+                    <span>🤖</span>
+
+                    <div>
+
+                        <strong>
+                            AIHub Assistant
+                        </strong>
+
+                        <small>
+                            Ask our AI assistant
+                        </small>
+
+                    </div>
+
+                </button>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         SAVED MODELS
+         ================================================= -->
+
+    <section class="dashboard-card saved-section">
+
+        <div class="card-header">
+
+            <div>
+
+                <p class="section-label">
+                    YOUR COLLECTION
+                </p>
+
+                <h2>
+                    Saved Models
+                </h2>
+
+            </div>
+
+
+            <a href="marketplace.html">
+                View Marketplace →
+            </a>
+
+        </div>
+
+
+        <div
+            id="savedModelsArea"
+            class="saved-models-grid">
+
+            <div class="dashboard-loading">
+
+                Loading saved models...
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         PROFILE SUMMARY
+         ================================================= -->
+
+    <section class="profile-summary">
+
+
+        <div class="profile-avatar">
+
+            <img
+                id="profilePhoto"
+                src="https://ui-avatars.com/api/?name=User"
+                alt="Profile"
+            >
+
+        </div>
+
+
+        <div class="profile-info">
+
+            <p class="section-label">
+                YOUR ACCOUNT
+            </p>
+
+            <h2 id="profileName">
+                User
+            </h2>
+
+            <p id="profileEmail">
+                user@email.com
+            </p>
+
+        </div>
+
+
+        <a
+            href="profile.html"
+            class="secondary-btn">
+
+            View Profile
+
+        </a>
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     DASHBOARD JS
+     ===================================================== -->
+
+<script
+    type="module"
+    src="../js/dashboard.js">
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+/* Responsive styles */
+@media (max-width: 900px) {
+
+    .nav-links {
+
+        display: none;
+
+    }
+
+
+    .hero {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 60px 6%;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 45px;
+
+    }
+
+
+    .hero-buttons {
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .feature-grid {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+
+    .category-grid {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+
+        padding: 0 5%;
+
+    }
+
+
+    .nav-actions .login-btn {
+
+        display: none;
+
+    }
+
+
+    .hero {
+
+        padding: 50px 5%;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .hero-card {
+
+        width: 100%;
+
+        max-width: 320px;
+
+    }
+
+
+    .search-section,
+    .features,
+    .categories {
+
+        padding: 60px 5%;
+
+    }
+
+
+    .search-box {
+
+        flex-direction: column;
+
+    }
+
+
+    .search-box input {
+
+        border-radius: 8px;
+
+    }
+
+
+    .search-box button {
+
+        margin-top: 10px;
+
+        border-radius: 8px;
+
+    }
+
+
+    .feature-grid,
+    .category-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .section-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+
+    .cta {
+
+        margin: 20px 5% 60px;
+
+    }
+
+}

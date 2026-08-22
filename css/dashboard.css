@@ -1,0 +1,899 @@
+/* =====================================================
+   AIHUB DASHBOARD
+   ===================================================== */
+
+
+/* =====================================================
+   DASHBOARD CONTAINER
+   ===================================================== */
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 45px 25px 80px;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   WELCOME SECTION
+   ===================================================== */
+
+.dashboard-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.dashboard-welcome h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 8px 0 12px;
+}
+
+.dashboard-welcome h1 span {
+    background: linear-gradient(
+        90deg,
+        #8b7cff,
+        #b78cff
+    );
+
+    background-clip: text;
+    color: transparent;
+}
+
+.dashboard-welcome p:not(.section-label) {
+    color: #858b9c;
+    max-width: 650px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* =====================================================
+   DASHBOARD USER NAVIGATION
+   ===================================================== */
+
+.dashboard-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-user-photo {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #3b365f;
+}
+
+.nav-user-name {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   LOGOUT BUTTON
+   ===================================================== */
+
+.logout-btn {
+    border: 1px solid #303647;
+    background: transparent;
+    color: #c5cad7;
+    padding: 8px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.logout-btn:hover {
+    border-color: #8b7cff;
+    color: #ffffff;
+    background: #181b2a;
+}
+
+
+/* =====================================================
+   STATISTICS GRID
+   ===================================================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================================
+   STAT CARD
+   ===================================================== */
+
+.dashboard-stat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 22px;
+
+    background: #111522;
+    border: 1px solid #292f40;
+    border-radius: 15px;
+
+    transition: transform 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.dashboard-stat:hover {
+    transform: translateY(-3px);
+    border-color: #3d4260;
+}
+
+
+/* =====================================================
+   STAT ICON
+   ===================================================== */
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #1c2030;
+    border-radius: 12px;
+
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   STAT TEXT
+   ===================================================== */
+
+.dashboard-stat span {
+    display: block;
+
+    color: #777f91;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 0.7px;
+
+    margin-bottom: 5px;
+}
+
+.dashboard-stat strong {
+    display: block;
+    font-size: 25px;
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   MAIN DASHBOARD GRID
+   ===================================================== */
+
+.dashboard-grid {
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr;
+
+    gap: 22px;
+
+    margin-bottom: 22px;
+}
+
+
+/* =====================================================
+   DASHBOARD CARD
+   ===================================================== */
+
+.dashboard-card {
+    background: #111522;
+
+    border: 1px solid #292f40;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   CARD HEADER
+   ===================================================== */
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+.card-header h2 {
+    margin: 5px 0 0;
+
+    font-size: 22px;
+
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   AI BADGE
+   ===================================================== */
+
+.ai-badge {
+    padding: 6px 9px;
+
+    border-radius: 6px;
+
+    background: #211f45;
+
+    color: #a79fff;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   RECOMMENDATION
+   ===================================================== */
+
+.recommendation-item {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 18px;
+
+    background: #181c29;
+
+    border: 1px solid #292f40;
+
+    border-radius: 12px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   RECOMMENDATION ICON
+   ===================================================== */
+
+.recommendation-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #211f45;
+
+    border-radius: 12px;
+
+    font-size: 27px;
+
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   RECOMMENDATION INFORMATION
+   ===================================================== */
+
+.recommendation-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.recommendation-info h3 {
+    margin: 0 0 5px;
+
+    color: #ffffff;
+
+    font-size: 17px;
+}
+
+.recommendation-info p {
+    margin: 0;
+
+    color: #818899;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   MATCH BADGE
+   ===================================================== */
+
+.match-badge {
+    color: #69dda0;
+
+    font-weight: 700;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   DASHBOARD ACTIONS
+   ===================================================== */
+
+.dashboard-actions {
+    display: flex;
+
+    gap: 8px;
+
+    margin-top: 12px;
+}
+
+.dashboard-actions a {
+    color: #9b93ff;
+
+    font-size: 12px;
+
+    text-decoration: none;
+}
+
+.dashboard-actions a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   QUICK ACTIONS
+   ===================================================== */
+
+.quick-actions {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+/* =====================================================
+   QUICK ACTION BUTTON / LINK
+   ===================================================== */
+
+.quick-action {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 15px;
+
+    background: #181c29;
+
+    border: 1px solid transparent;
+
+    border-radius: 11px;
+
+    color: inherit;
+
+    text-decoration: none;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+.quick-action:hover {
+    border-color: #3b3d55;
+
+    background: #1c2030;
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   QUICK ACTION ICON
+   ===================================================== */
+
+.quick-action > span {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #211f45;
+
+    border-radius: 10px;
+
+    font-size: 21px;
+
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   QUICK ACTION TEXT
+   ===================================================== */
+
+.quick-action strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+}
+
+.quick-action small {
+    color: #777f91;
+
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   SAVED MODELS SECTION
+   ===================================================== */
+
+.saved-section {
+    margin-bottom: 22px;
+}
+
+
+/* =====================================================
+   SAVED MODELS GRID
+   ===================================================== */
+
+.saved-models-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+
+/* =====================================================
+   SAVED MODEL CARD
+   ===================================================== */
+
+.saved-model {
+    padding: 18px;
+
+    background: #181c29;
+
+    border: 1px solid #292f40;
+
+    border-radius: 12px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.saved-model:hover {
+    transform: translateY(-3px);
+
+    border-color: #3b3d55;
+}
+
+
+/* =====================================================
+   SAVED MODEL ICON
+   ===================================================== */
+
+.saved-model-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #211f45;
+
+    border-radius: 12px;
+
+    font-size: 27px;
+
+    margin-bottom: 12px;
+}
+
+
+/* =====================================================
+   SAVED MODEL TEXT
+   ===================================================== */
+
+.saved-model h3 {
+    margin: 0 0 5px;
+
+    color: #ffffff;
+
+    font-size: 16px;
+}
+
+.saved-model p {
+    color: #7e8596;
+
+    font-size: 13px;
+
+    margin: 0 0 15px;
+}
+
+
+/* =====================================================
+   SAVED MODEL LINK
+   ===================================================== */
+
+.saved-model a {
+    color: #9b93ff;
+
+    font-size: 13px;
+
+    text-decoration: none;
+}
+
+.saved-model a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   PROFILE SUMMARY
+   ===================================================== */
+
+.profile-summary {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 22px;
+
+    background: #111522;
+
+    border: 1px solid #292f40;
+
+    border-radius: 18px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   PROFILE AVATAR
+   ===================================================== */
+
+.profile-avatar img {
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 2px solid #3b365f;
+}
+
+
+/* =====================================================
+   PROFILE INFO
+   ===================================================== */
+
+.profile-info {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.profile-info h2 {
+    margin: 3px 0;
+
+    color: #ffffff;
+
+    font-size: 21px;
+}
+
+.profile-info p:last-child {
+    color: #7f8798;
+
+    margin: 0;
+
+    word-break: break-word;
+}
+
+
+/* =====================================================
+   LOADING
+   ===================================================== */
+
+.dashboard-loading {
+    padding: 35px;
+
+    text-align: center;
+
+    color: #7f8798;
+}
+
+
+/* =====================================================
+   EMPTY STATE
+   ===================================================== */
+
+.dashboard-empty {
+    padding: 30px 20px;
+
+    text-align: center;
+
+    color: #7f8798;
+}
+
+.dashboard-empty p {
+    margin-bottom: 15px;
+}
+
+
+/* =====================================================
+   PRIMARY BUTTON SUPPORT
+   ===================================================== */
+
+.dashboard-container .primary-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   MOBILE / TABLET
+   ===================================================== */
+
+@media (max-width: 1100px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saved-models-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+   ===================================================== */
+
+@media (max-width: 800px) {
+
+    .dashboard-container {
+        padding: 35px 20px 60px;
+    }
+
+    .dashboard-welcome {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        margin-bottom: 28px;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 36px;
+    }
+
+    .dashboard-user {
+        gap: 8px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    .dashboard-container {
+        padding: 25px 15px 50px;
+    }
+
+
+    /* Welcome */
+
+    .dashboard-welcome {
+        gap: 20px;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 30px;
+    }
+
+    .dashboard-welcome p:not(.section-label) {
+        font-size: 14px;
+    }
+
+
+    /* Stats */
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+    }
+
+    .dashboard-stat {
+        padding: 18px;
+    }
+
+
+    /* Dashboard Grid */
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+
+    /* Cards */
+
+    .dashboard-card {
+        padding: 18px;
+
+        border-radius: 15px;
+    }
+
+
+    /* Card Header */
+
+    .card-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        margin-bottom: 18px;
+    }
+
+
+    /* Recommendation */
+
+    .recommendation-item {
+        align-items: flex-start;
+
+        flex-wrap: wrap;
+
+        padding: 15px;
+    }
+
+    .recommendation-info {
+        width: calc(100% - 70px);
+    }
+
+    .match-badge {
+        width: 100%;
+
+        margin-top: 5px;
+
+        padding-left: 71px;
+    }
+
+
+    /* Saved Models */
+
+    .saved-models-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Profile */
+
+    .profile-summary {
+        align-items: flex-start;
+
+        flex-wrap: wrap;
+
+        padding: 18px;
+    }
+
+    .profile-info {
+        width: calc(100% - 85px);
+    }
+
+
+    /* Navbar User */
+
+    .dashboard-user {
+        gap: 5px;
+    }
+
+    .dashboard-user span {
+        display: none;
+    }
+
+
+    /* Logout */
+
+    .logout-btn {
+        padding: 7px 10px;
+
+        font-size: 12px;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL DEVICES
+   ===================================================== */
+
+@media (max-width: 400px) {
+
+    .dashboard-welcome h1 {
+        font-size: 27px;
+    }
+
+    .stat-icon {
+        width: 42px;
+        height: 42px;
+
+        font-size: 19px;
+    }
+
+    .dashboard-stat strong {
+        font-size: 22px;
+    }
+
+    .profile-avatar img {
+        width: 55px;
+        height: 55px;
+    }
+
+}

@@ -1,0 +1,317 @@
+<!-- AI Model Recommendation -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Finder | AIHub</title>
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="../css/recommend.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <a href="../index.html" class="logo">
+        <span>AI</span>Hub
+    </a>
+
+    <div class="nav-links">
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+        <a href="marketplace.html">
+            Marketplace
+        </a>
+
+        <a href="recommend.html">
+            AI Finder
+        </a>
+
+        <a href="compare.html">
+            Compare
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= HEADER ================= -->
+
+<section class="finder-header">
+
+    <p class="section-label">
+        SMART AI RECOMMENDATION
+    </p>
+
+    <h1>
+        Find the Perfect AI Model 🤖
+    </h1>
+
+    <p>
+        Tell us what you need and AIHub will
+        recommend the most suitable AI models.
+    </p>
+
+</section>
+
+
+<!-- ================= FINDER ================= -->
+
+<main class="finder-container">
+
+
+    <!-- FORM -->
+
+    <section class="finder-card">
+
+        <h2>
+            Tell us about your requirements
+        </h2>
+
+        <p class="form-description">
+            Our recommendation engine evaluates
+            your use case, budget and technical needs.
+        </p>
+
+
+        <form id="recommendForm">
+
+
+            <!-- USE CASE -->
+
+            <div class="form-group">
+
+                <label>
+                    What will you use AI for?
+                </label>
+
+                <select id="useCase" required>
+
+                    <option value="">
+                        Select your use case
+                    </option>
+
+                    <option value="Coding">
+                        💻 Coding & Development
+                    </option>
+
+                    <option value="NLP">
+                        📝 Text & NLP
+                    </option>
+
+                    <option value="Computer Vision">
+                        👁️ Computer Vision
+                    </option>
+
+                    <option value="Speech">
+                        🗣️ Speech & Audio
+                    </option>
+
+                    <option value="Data Science">
+                        📊 Data Science
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- BUDGET -->
+
+            <div class="form-group">
+
+                <label>
+                    Monthly Budget
+                </label>
+
+                <select id="budget" required>
+
+                    <option value="">
+                        Select your budget
+                    </option>
+
+                    <option value="500">
+                        ₹500 or less
+                    </option>
+
+                    <option value="1000">
+                        ₹500 – ₹1,000
+                    </option>
+
+                    <option value="2000">
+                        ₹1,000 – ₹2,000
+                    </option>
+
+                    <option value="5000">
+                        ₹2,000 – ₹5,000
+                    </option>
+
+                    <option value="10000">
+                        ₹5,000+
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- TECHNICAL LEVEL -->
+
+            <div class="form-group">
+
+                <label>
+                    Technical Experience
+                </label>
+
+                <select id="technicalLevel" required>
+
+                    <option value="">
+                        Select your level
+                    </option>
+
+                    <option value="beginner">
+                        🌱 Beginner
+                    </option>
+
+                    <option value="intermediate">
+                        ⚡ Intermediate
+                    </option>
+
+                    <option value="advanced">
+                        🚀 Advanced
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- PERFORMANCE -->
+
+            <div class="form-group">
+
+                <label>
+                    Required Performance
+                </label>
+
+                <select id="performance" required>
+
+                    <option value="">
+                        Select performance
+                    </option>
+
+                    <option value="basic">
+                        Basic
+                    </option>
+
+                    <option value="medium">
+                        Medium
+                    </option>
+
+                    <option value="high">
+                        High
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- PRIORITY -->
+
+            <div class="form-group">
+
+                <label>
+                    What matters most?
+                </label>
+
+                <select id="priority" required>
+
+                    <option value="">
+                        Select priority
+                    </option>
+
+                    <option value="price">
+                        💰 Low Price
+                    </option>
+
+                    <option value="performance">
+                        ⚡ Performance
+                    </option>
+
+                    <option value="trust">
+                        🛡️ Reliability & Trust
+                    </option>
+
+                    <option value="rating">
+                        ⭐ User Rating
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="primary-btn find-btn">
+
+                ✨ Find My AI
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= RESULTS ================= -->
+
+    <section
+        id="recommendationResults"
+        class="results-section">
+
+        <div class="result-placeholder">
+
+            <div class="big-icon">
+                🤖
+            </div>
+
+            <h2>
+                Your AI recommendations
+            </h2>
+
+            <p>
+                Complete the form to discover
+                the best AI models for you.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="../js/recommend.js"></script>
+
+</body>
+
+</html>

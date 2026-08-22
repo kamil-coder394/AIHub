@@ -1,0 +1,380 @@
+/* ================= HEADER ================= */
+
+.finder-header {
+
+    text-align: center;
+
+    padding: 70px 20px 45px;
+
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            #29215c,
+            transparent 45%
+        );
+
+}
+
+
+.finder-header h1 {
+
+    font-size: 45px;
+
+    margin: 10px 0;
+
+}
+
+
+.finder-header > p:not(.section-label) {
+
+    color: #858b9c;
+
+}
+
+
+/* ================= CONTAINER ================= */
+
+.finder-container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 30px 20px 80px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+}
+
+
+/* ================= FORM CARD ================= */
+
+.finder-card {
+
+    background: #111522;
+
+    border: 1px solid #292f40;
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+}
+
+
+.finder-card h2 {
+
+    margin-bottom: 8px;
+
+}
+
+
+.form-description {
+
+    color: #858b9c;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* ================= FORM ================= */
+
+.form-group {
+
+    margin-bottom: 20px;
+
+}
+
+
+.form-group label {
+
+    display: block;
+
+    color: #c7cbd5;
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.form-group select {
+
+    width: 100%;
+
+    padding: 13px;
+
+    background: #181c29;
+
+    border: 1px solid #303646;
+
+    border-radius: 8px;
+
+    color: white;
+
+    outline: none;
+
+}
+
+
+.form-group select:focus {
+
+    border-color: #6c63ff;
+
+}
+
+
+/* ================= BUTTON ================= */
+
+.find-btn {
+
+    width: 100%;
+
+    border: none;
+
+    cursor: pointer;
+
+    margin-top: 5px;
+
+    padding: 14px;
+
+}
+
+
+/* ================= RESULTS ================= */
+
+.results-section {
+
+    min-height: 500px;
+
+}
+
+
+.result-placeholder {
+
+    height: 100%;
+
+    min-height: 450px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+    background: #111522;
+
+    border: 1px solid #292f40;
+
+    border-radius: 18px;
+
+}
+
+
+.big-icon {
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.result-placeholder p {
+
+    color: #858b9c;
+
+}
+
+
+/* ================= RESULT CARD ================= */
+
+.recommendation-title {
+
+    margin-bottom: 20px;
+
+}
+
+
+.recommendation-card {
+
+    background: #111522;
+
+    border: 1px solid #292f40;
+
+    border-radius: 15px;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    position: relative;
+
+}
+
+
+.recommendation-card.best {
+
+    border-color: #6c63ff;
+
+    background:
+        linear-gradient(
+            145deg,
+            #1c193d,
+            #111522
+        );
+
+}
+
+
+.best-badge {
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 15px;
+
+    background: #6c63ff;
+
+    padding: 5px 9px;
+
+    border-radius: 5px;
+
+    font-size: 11px;
+
+}
+
+
+.rec-top {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.rec-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #201d46;
+
+    border-radius: 10px;
+
+    font-size: 24px;
+
+}
+
+
+.rec-top h3 {
+
+    margin: 0 0 5px;
+
+}
+
+
+.rec-category {
+
+    color: #8c85ff;
+
+    font-size: 12px;
+
+}
+
+
+.score {
+
+    margin-top: 18px;
+
+}
+
+
+.score-bar {
+
+    height: 7px;
+
+    background: #292f40;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    margin-top: 7px;
+
+}
+
+
+.score-fill {
+
+    height: 100%;
+
+    background: #6c63ff;
+
+    border-radius: 10px;
+
+}
+
+
+.rec-details {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 15px;
+
+    color: #9ba1b0;
+
+    font-size: 13px;
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 800px) {
+
+    .finder-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .finder-header h1 {
+
+        font-size: 34px;
+
+    }
+
+}
