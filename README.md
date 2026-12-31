@@ -1,6 +1,10 @@
 # AIHub — AI Model Marketplace
 
 <p align="center">
+  <img src="aihub-banner.png" alt="AIHub — AI Model Marketplace banner" width="100%" />
+</p>
+
+<p align="center">
   <strong>Discover. Compare. Choose the right AI solution.</strong>
 </p>
 
@@ -90,7 +94,7 @@ Open `index.html` in your browser, or use the VS Code Live Server extension.
 - Add more AI tools and richer model information.
 - Improve recommendation criteria and filtering.
 - Add more detailed comparison attributes.
-- Include project screenshots and walkthrough documentation.
+- Include more screenshots and walkthrough documentation.
 
 ## Author
 
